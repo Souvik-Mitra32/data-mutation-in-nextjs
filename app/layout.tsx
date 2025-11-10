@@ -1,8 +1,8 @@
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
-  title: "Data Mutation",
-  description: "Testing server actions with Forms",
+  title: "Server actions Not in Forms",
+  description: "Testing to check how server actions works without Forms",
 }
 
 export default function RootLayout({

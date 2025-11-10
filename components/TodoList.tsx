@@ -1,4 +1,5 @@
 import { getTodos } from "@/api/todos"
+import { TodoItem } from "./TodoItem"
 
 export async function TodoList() {
   const todos = await getTodos()
@@ -6,14 +7,7 @@ export async function TodoList() {
   return (
     <ul>
       {todos.map((todo) => (
-        <li
-          key={todo.id}
-          style={{
-            textDecoration: `${todo.completed ? "line-through" : ""}`,
-          }}
-        >
-          {todo.title}
-        </li>
+        <TodoItem key={todo.id} {...todo} />
       ))}
     </ul>
   )

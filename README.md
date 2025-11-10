@@ -1,3 +1,3 @@
-# Data Mutation
+# Server actions Not in Forms
 
-Testing server actions with Forms
+Testing to check how server actions works without Forms

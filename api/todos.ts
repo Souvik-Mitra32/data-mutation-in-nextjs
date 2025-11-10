@@ -8,7 +8,7 @@ type Todo = {
 }
 
 export async function getTodos() {
-  await wait(2000)
+  // await wait(2000)
 
   const res = await fetch("http://localhost:3001/todos")
   const { data } = await res.json()
